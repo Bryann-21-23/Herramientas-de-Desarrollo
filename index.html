@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herramientas de Desarrollo</title>
+    <meta name="description" content="Herramientas de desarrollo para potenciar las capacidades y rendimiento de los desarrolladores">
+    <link rel="icon" type="image/x-icon" href="./images/imagen-herramientas.ico">
+    
+    <meta name="author" content="Bryann Barrenechea">
+    
+    <meta property="og:title" content="Herramientas de Desarrollo">
+    <meta property="og:description" content="Herramientas de desarrollo para potenciar las capacidades y rendimiento de los desarrolladores">
+    <meta property="og:image" content="./images/imagen-og.jpg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:site_name" content="Herramientas de Programación">
+</head>
+<body>
+<header>
+    <img src="./images/imagen-herramientas.png" alt="Imagen ilustrativa de herramientas de desarrollo, como engranajes y llaves" style="height: 300px; width: auto;">
+    <h1>Herramientas de Desarrollo</h1>
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="#introduccion">Inicio</a></li>
+            <li><a href="#herramientas">Herramientas</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#registro">Registro</a></li>
+            <li><a href="#nosotros">Por qué Elegirnos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#redes-sociales">Redes Sociales</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section id="introduccion">
+        <h2>Bienvenido a Herramientas de Desarrollo</h2>
+        
+        <p>
+            Bienvenido a nuestra comunidad de desarrolladores.
+             Aquí compartimos herramientas, ideas y recursos que 
+             hacen más fácil el camino en programación. Creemos 
+             que aprender y crear software es mejor cuando se hace
+              en equipo, por eso encontrarás desde utilidades básicas
+               hasta entornos avanzados, siempre pensados para crecer
+                juntos como programadores.
+        </p>
+    </section>
+
+    <section id="herramientas">
+        
+    <table>
+        <caption>Catálogo de herramientas disponibles</caption>
+        <thead>
+            <tr>
+                <th scope="col">Nombre</th>
+                <th scope="col">Descripción</th>
+                <th scope="col">Precio</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+            <tr>
+                <th scope="row">Git</th>
+                <td>Sistema de control de versiones distribuido.</td>
+                <td><data value="10.00">$10.00</data></td>
+            </tr>
+            <tr>
+                <th scope="row">Visual Studio Code</th>
+                <td>Editor de código fuente ligero pero potente.</td>
+                <td><data value="10.00">$10.00</data></td>
+            </tr>
+            <tr>
+                <th scope="row">Docker</th>
+                <td>Plataforma para desarrollar, enviar y ejecutar aplicaciones en contenedores.</td>
+                <td><data value="30.00">$30.00</data></td>
+            </tr>
+            <tr>
+                <th scope="row">GitHub Copilot</th>
+                <td>Herramienta de inteligencia artificial para autocompletar código.</td>
+                <td><data value="90.00">$90.00</data></td>
+            </tr>
+            <tr>
+                <th scope="row">GPT 5</th>
+                <td>Modelo de lenguaje de inteligencia artificial de última generación.</td>
+                <td><data value="100.00">$100.00</data></td>
+            </tr>
+        </tbody>
+    </table>
+    </section>
+    <section id="planes">
+            <h2>Planes de Suscripción</h2>
+
+            <article>
+            <h3>Plan Básico</h3>
+            <p>Inversión:<data value="49.99">$49.99</data></p>
+            <h4>Beneficios</h4>
+
+            <ul>
+                <li>Acceso a todas las herramientas de programación por 1 semana.</li>
+                <li>Git y Visual Studio Code todo el mes.</li>
+                <li>Soporte técnico básico.</li>  
+            </ul>
+            </article>
+
+            <article>
+            <h3>Plan Avanzado</h3>
+            <p>Inversión:<data value="99.99">$99.99</data></p>
+            <h4>Beneficios</h4>
+            <ul>
+                <li>Acceso a todas las herramientas de programación por 2 semanas.</li>
+                <li>Git, Visual Studio Code y Docker todo el mes.</li>
+                <li>Soporte técnico prioritario.</li>
+            </ul>
+            </article>
+
+            <article>
+            <h3>Plan Premium</h3>
+            <p>Inversión:<data value="199.99">$199.99</data></p>
+            <h4>Beneficios</h4>
+            <ul>
+                <li>Acceso a todas las herramientas de programación por 1 mes.</li>
+                <li>Asesor de soporte técnico personal por todo el mes.</li>
+            </ul>
+            </article>
+    </section>
+
+    <section id="registro">
+    <form >
+        <fieldset style="display: flex; flex-direction: column;">
+            <legend>Formulario de Registro</legend>
+
+            <label for="nombre-reg">Nombre:</label>
+            <input type="text" id="nombre-reg" name="nombre-reg" autocomplete="name" required>
+
+            <label for="email-reg">Correo Electrónico:</label>
+            <input type="email" id="email-reg" name="email-reg" autocomplete="email" required>
+
+            <label for="contraseña-reg">Contraseña:</label>
+            <input type="password" id="contraseña-reg" name="contraseña-reg" autocomplete="new-password" required>
+
+            <label for="plan">Seleccione un Plan:</label>
+            <select id="plan" name="plan" required>
+                <option value="">-- Selecciona un plan --</option>
+                <option value="basico">Plan Básico</option>
+                <option value="avanzado">Plan Avanzado</option>
+                <option value="premium">Plan Premium</option>
+            </select>
+
+            <label for="TyC">Acepto los Términos y Condiciones</label>
+            <input type="checkbox" id="TyC" name="TyC" required>
+            
+            <button type="submit">Enviar</button>
+
+        </fieldset>
+    </form>
+    </section>
+
+    <section id="nosotros">
+        <h2>Por qué Elegirnos</h2>
+        <p>Este proyecto tiene como objetivo proporcionar una plataforma 
+            integral para el aprendizaje y la práctica de herramientas 
+            de desarrollo de software. Los usuarios pueden registrarse 
+            para acceder a una variedad de herramientas y recursos que 
+            les ayudarán a mejorar sus habilidades de programación y desarrollo.</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Si tienes alguna pregunta o necesitas más información, 
+            no dudes en ponerte en contacto con nosotros a través del siguiente formulario.</p>
+        <form >
+        <fieldset style="display: flex; flex-direction: column;">
+            <legend>Deja tus datos y nos contactaremos contigo</legend>
+            <label for="nombre-cont">Nombre:</label>
+            <input type="text" id="nombre-cont" name="nombre-cont" autocomplete="name" required>
+
+            <label for="email-cont">Correo Electrónico:</label>
+            <input type="email" id="email-cont" name="email-cont" autocomplete="email" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </fieldset>        
+        </form>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2025 Herramientas de Desarrollo. Todos los derechos reservados.</p>
+    <h3>Síguenos en Redes Sociales</h3>
+    <nav id="redes-sociales" aria-label="Redes Sociales">
+        
+        <ul>
+            <li><a href="https://www.facebook.com/" rel="noopener noreferrer" target="_blank">Facebook</a></li>
+            <li><a href="https://www.twitter.com/" rel="noopener noreferrer" target="_blank">Twitter</a></li>
+            <li><a href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+        </ul>
+    </nav>
+</footer>
+</body>
+</html>
